@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1 style="color:red;">Test Page</h1>
+
+<img src="C:\Users\sc\Desktop\TestPage\InfosysLogo.png" width="150px" height="80px" alt="InfosysLogo"> 
+
+<p>Show on github pages works</p>
+</body>
+</html>
